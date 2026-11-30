@@ -1,4 +1,9 @@
 # HeartWise — reproducible ML evaluation
+## Live Application
+
+Explore HeartWise, an interactive machine learning application for heart disease classification and lifestyle risk analysis.
+
+Launch HeartWise - https://heartwise-main.streamlit.app/
 
 An educational portfolio study of two binary classification datasets. It is not a medical device or a personal risk/diagnostic calculator.
 
