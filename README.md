@@ -24,7 +24,11 @@ python analysis.py
 streamlit run app.py
 ```
 
-Open the notebooks in Jupyter. They reference the shared implementation to prevent inconsistent preprocessing. The legacy root `.pkl` files are not used by the revised app.
+Open the two notebooks in `notebooks/` in Jupyter. Both contain the complete data audit, EDA, train/test split, preprocessing, model selection, holdout evaluation, subgroup analysis, permutation importance, and export code. They independently reproduce the deployed model scores. Exploratory hyperparameter sensitivity is confined to training folds; the existing deployed configurations are retained. Review exports are saved separately in `review_exports/`.
+
+Run `python test_predictions.py` to verify that contrasting fictional inputs generate both classification outcomes through both Streamlit forms.
+
+The additional `notebooks/reliability_evaluation.ipynb` audits conflicting records, missingness by outcome, repeated stratified cross-validation, prediction-class diversity, and clinical feature sensitivity. It does not retune or replace the existing models using already examined data.
 
 ## Data and limitations
 
