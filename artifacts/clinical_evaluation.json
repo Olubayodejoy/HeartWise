@@ -1,0 +1,262 @@
+{
+  "task": "clinical",
+  "audit": {
+    "rows": 918,
+    "columns": 12,
+    "missing": {
+      "Age": 0,
+      "Sex": 0,
+      "ChestPainType": 0,
+      "RestingBP": 0,
+      "Cholesterol": 0,
+      "FastingBS": 0,
+      "RestingECG": 0,
+      "MaxHR": 0,
+      "ExerciseAngina": 0,
+      "Oldpeak": 0,
+      "ST_Slope": 0,
+      "HeartDisease": 0
+    },
+    "duplicates": 0,
+    "class_counts": {
+      "0": 410,
+      "1": 508
+    },
+    "sex_distribution": {
+      "F": {
+        "size": 193,
+        "mean": 0.25906735751295334
+      },
+      "M": {
+        "size": 725,
+        "mean": 0.6317241379310344
+      }
+    },
+    "RestingBP_zero": 1,
+    "Cholesterol_zero": 172
+  },
+  "train_n": 688,
+  "test_n": 230,
+  "cv": {
+    "dummy": {
+      "roc_auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "neg_brier_score": -0.24711181163724602
+    },
+    "logistic": {
+      "roc_auc": 0.9244999878909812,
+      "balanced_accuracy": 0.8485271366725067,
+      "neg_brier_score": -0.10838086041040076
+    },
+    "forest": {
+      "roc_auc": 0.9275342368950596,
+      "balanced_accuracy": 0.8548834226810236,
+      "neg_brier_score": -0.10657112034394392
+    }
+  },
+  "selected": "forest",
+  "holdout": {
+    "n": 230,
+    "positives": 127,
+    "accuracy": 0.9043478260869565,
+    "balanced_accuracy": 0.9005427719593303,
+    "precision": 0.8947368421052632,
+    "recall": 0.937007874015748,
+    "specificity": 0.8640776699029126,
+    "roc_auc": 0.9425120403638866,
+    "brier": 0.09233498862426874,
+    "tn": 89,
+    "fp": 14,
+    "fn": 8,
+    "tp": 119
+  },
+  "subgroups": [
+    {
+      "group": "sex",
+      "value": "F",
+      "n": 47,
+      "positives": 8,
+      "accuracy": 0.9574468085106383,
+      "balanced_accuracy": 0.9246794871794872,
+      "precision": 0.875,
+      "recall": 0.875,
+      "specificity": 0.9743589743589743,
+      "roc_auc": 0.971153846153846,
+      "brier": 0.07323771051098571,
+      "tn": 38,
+      "fp": 1,
+      "fn": 1,
+      "tp": 7
+    },
+    {
+      "group": "sex",
+      "value": "M",
+      "n": 183,
+      "positives": 119,
+      "accuracy": 0.8907103825136612,
+      "balanced_accuracy": 0.8690257352941176,
+      "precision": 0.896,
+      "recall": 0.9411764705882353,
+      "specificity": 0.796875,
+      "roc_auc": 0.9252888655462184,
+      "brier": 0.09723975404134141,
+      "tn": 51,
+      "fp": 13,
+      "fn": 7,
+      "tp": 112
+    },
+    {
+      "group": "age_band",
+      "value": "<45",
+      "n": 49,
+      "positives": 12,
+      "accuracy": 0.9387755102040817,
+      "balanced_accuracy": 0.9594594594594594,
+      "precision": 0.8,
+      "recall": 1.0,
+      "specificity": 0.918918918918919,
+      "roc_auc": 0.972972972972973,
+      "brier": 0.07015175601656719,
+      "tn": 34,
+      "fp": 3,
+      "fn": 0,
+      "tp": 12
+    },
+    {
+      "group": "age_band",
+      "value": "45\u201359",
+      "n": 135,
+      "positives": 79,
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.8868670886075949,
+      "precision": 0.9102564102564102,
+      "recall": 0.8987341772151899,
+      "specificity": 0.875,
+      "roc_auc": 0.9265370705244123,
+      "brier": 0.10307423940919756,
+      "tn": 49,
+      "fp": 7,
+      "fn": 8,
+      "tp": 71
+    },
+    {
+      "group": "age_band",
+      "value": "60+",
+      "n": 46,
+      "positives": 36,
+      "accuracy": 0.9130434782608695,
+      "balanced_accuracy": 0.8,
+      "precision": 0.9,
+      "recall": 1.0,
+      "specificity": 0.6,
+      "roc_auc": 0.9333333333333333,
+      "brier": 0.08444758735931181,
+      "tn": 6,
+      "fp": 4,
+      "fn": 0,
+      "tp": 36
+    }
+  ],
+  "without_sex_holdout": {
+    "n": 230,
+    "positives": 127,
+    "accuracy": 0.8826086956521739,
+    "balanced_accuracy": 0.8771882883571592,
+    "precision": 0.8676470588235294,
+    "recall": 0.9291338582677166,
+    "specificity": 0.8252427184466019,
+    "roc_auc": 0.9376194480544301,
+    "brier": 0.10021901564132059,
+    "tn": 85,
+    "fp": 18,
+    "fn": 9,
+    "tp": 118
+  },
+  "without_sex_subgroups": [
+    {
+      "group": "sex",
+      "value": "F",
+      "n": 47,
+      "positives": 8,
+      "accuracy": 0.851063829787234,
+      "balanced_accuracy": 0.9102564102564102,
+      "precision": 0.5333333333333333,
+      "recall": 1.0,
+      "specificity": 0.8205128205128205,
+      "roc_auc": 0.9743589743589743,
+      "brier": 0.09989496930630475,
+      "tn": 32,
+      "fp": 7,
+      "fn": 0,
+      "tp": 8
+    },
+    {
+      "group": "sex",
+      "value": "M",
+      "n": 183,
+      "positives": 119,
+      "accuracy": 0.8907103825136612,
+      "balanced_accuracy": 0.8762473739495799,
+      "precision": 0.9090909090909091,
+      "recall": 0.9243697478991597,
+      "specificity": 0.828125,
+      "roc_auc": 0.9245010504201681,
+      "brier": 0.10030224065632465,
+      "tn": 53,
+      "fp": 11,
+      "fn": 9,
+      "tp": 110
+    },
+    {
+      "group": "age_band",
+      "value": "<45",
+      "n": 49,
+      "positives": 12,
+      "accuracy": 0.9183673469387755,
+      "balanced_accuracy": 0.9459459459459459,
+      "precision": 0.75,
+      "recall": 1.0,
+      "specificity": 0.8918918918918919,
+      "roc_auc": 0.9684684684684685,
+      "brier": 0.07847547458236209,
+      "tn": 33,
+      "fp": 4,
+      "fn": 0,
+      "tp": 12
+    },
+    {
+      "group": "age_band",
+      "value": "45\u201359",
+      "n": 135,
+      "positives": 79,
+      "accuracy": 0.8666666666666667,
+      "balanced_accuracy": 0.8600813743218807,
+      "precision": 0.8765432098765432,
+      "recall": 0.8987341772151899,
+      "specificity": 0.8214285714285714,
+      "roc_auc": 0.9208860759493671,
+      "brier": 0.1111179196905427,
+      "tn": 46,
+      "fp": 10,
+      "fn": 8,
+      "tp": 71
+    },
+    {
+      "group": "age_band",
+      "value": "60+",
+      "n": 46,
+      "positives": 36,
+      "accuracy": 0.8913043478260869,
+      "balanced_accuracy": 0.7861111111111111,
+      "precision": 0.8974358974358975,
+      "recall": 0.9722222222222222,
+      "specificity": 0.6,
+      "roc_auc": 0.9222222222222223,
+      "brier": 0.09139469966836362,
+      "tn": 6,
+      "fp": 4,
+      "fn": 1,
+      "tp": 35
+    }
+  ]
+}
